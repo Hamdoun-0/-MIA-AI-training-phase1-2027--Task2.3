@@ -19,7 +19,7 @@ class metrics_functions:
         #first part denminator
         x_magnitued = np.sqrt((x**2).sum())
         #Second part denminator
-        y_magnitued = np.sqrt((x**2).sum(axis =1))
+        y_magnitued = np.sqrt((y**2).sum(axis =1))
         denominator = x_magnitued * y_magnitued
         return numerator / denominator
     

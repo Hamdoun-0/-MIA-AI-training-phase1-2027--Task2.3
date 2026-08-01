@@ -31,4 +31,13 @@ def top_similar_5_comaprison_raw_VS_std_for_each_metric(engine,metrics):
 
     print("Pearson Correlation - Raw:\n", top5_Pearson_raw)
     print("\nPearson Correlation:\n", top5_Pearson_std)
-    
+
+
+    #we return this list latter will be used in the metrics_comaprsion_file
+    #need for the top5_result for each metric to compare each metric
+    return {
+        'Euclidean' : top5_euclidean_std,
+        'Manhattan' : top5_manhattan_std,
+        'Cosine' : top5_Cosine_std,
+        'Pearson' : top5_Pearson_std
+    }
