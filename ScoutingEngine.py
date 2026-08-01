@@ -45,11 +45,11 @@ class ScoutingEngine:
          return results
 
         #raw vs standarized top 5 shortlist function
-    def get_top_5(self,results_df):
+    def get_top_5(self,results_df, ascending=True):
          #execlude the target from the top 5
          filtered = results_df[results_df['Name'] != self.target]
          #sorting results by ascending to get the same score at first 
          #Note : Smaller score -> means Smaller distance -> means more similar to each other
-         sorted_results = filtered.sort_values(by='scores', ascending=True)
+         sorted_results = filtered.sort_values(by='scores', ascending=ascending)
          return sorted_results.head(5)
 

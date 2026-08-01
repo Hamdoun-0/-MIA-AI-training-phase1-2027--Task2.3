@@ -19,15 +19,15 @@ def top_similar_5_comaprison_raw_VS_std_for_each_metric(engine,metrics):
     #Cosine Similarity
     Cosine_raw = engine.get_shorlist(metrics.Cosine_Similarity,engine.raw_features_named)
     Cosine_std = engine.get_shorlist(metrics.Cosine_Similarity,engine.standarized_features_named)
-    top5_Cosine_raw = engine.get_top_5(Cosine_raw)
-    top5_Cosine_std = engine.get_top_5(Cosine_std)
+    top5_Cosine_raw = engine.get_top_5(Cosine_raw, ascending=False)
+    top5_Cosine_std = engine.get_top_5(Cosine_std, ascending=False)
     print("Cosine Similarity - Raw:\n", top5_Cosine_raw)
     print("\nCosine Similarity - Standardized:\n", top5_Cosine_std)
     #Pearson correlation
     Pearson_raw = engine.get_shorlist(metrics.pearson_correlation,engine.raw_features_named)
     Pearson_std = engine.get_shorlist(metrics.pearson_correlation,engine.standarized_features_named)
-    top5_Pearson_raw = engine.get_top_5(Pearson_raw)
-    top5_Pearson_std = engine.get_top_5(Pearson_std)
+    top5_Pearson_raw = engine.get_top_5(Pearson_raw, ascending=False)
+    top5_Pearson_std = engine.get_top_5(Pearson_std, ascending=False)
 
     print("Pearson Correlation - Raw:\n", top5_Pearson_raw)
     print("\nPearson Correlation:\n", top5_Pearson_std)
